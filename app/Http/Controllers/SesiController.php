@@ -31,9 +31,9 @@ class SesiController extends Controller
             if (Auth::user()->role == 'admin') {
                 return redirect('admin');
             } elseif (Auth::user()->role == 'provider') {
-                return redirect('admin/provider');
+                return redirect('provider');
             } elseif (Auth::user()->role == 'member') {
-                return redirect('admin/member');
+                return redirect('member');
             }
         } else {
             return back()->withErrors([

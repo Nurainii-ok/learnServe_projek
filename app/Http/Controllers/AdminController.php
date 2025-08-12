@@ -20,6 +20,6 @@ class AdminController extends Controller
     public function member()
     {
         // Member diarahkan ke halaman website utama
-        return view('member');
+        return view('welcome');
     }
 }
